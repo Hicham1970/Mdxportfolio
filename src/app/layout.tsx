@@ -25,7 +25,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <body className={cn(
-        "flex min-h-screen flex-col font-sans antialiased",
+        "flex min-h-screen flex-col font-sans antialiased max-w-3xl",
         inter.className,
         playfairDisplay.variable
       )}>
